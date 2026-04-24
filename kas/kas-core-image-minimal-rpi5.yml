@@ -1,0 +1,10 @@
+header:
+    version: 19
+    includes:
+      - kas/include/local.yml
+      - kas/include/rpi.yml
+      - kas/include/oe.yml
+      - kas/include/applayers.yml
+machine: HMI-rpi4
+target: core-image-minimal
+distro: MyDHMI.conf

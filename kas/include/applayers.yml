@@ -1,0 +1,17 @@
+header:
+  version: 19
+
+repos:
+  meta-qt5:
+    url: https://github.com/meta-qt5/meta-qt5.git
+    path: layers/meta-qt5
+    branch: kirkstone
+    commit: 644ebf220245bdc06e7696ccc90acc97a0dd2566
+  meta-qthmi-bsp:
+    path: layers/meta-qthmi-bsp
+  meta-qthmi-distro:
+    path: layers/meta-qthmi-distro
+  meta-qthmi-ui:
+    path: layers/meta-qthmi-ui
+  meta-waveshare:
+    path: layers/meta-waveshare

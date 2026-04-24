@@ -1,0 +1,6 @@
+layers/
+build/
+virtualenv/
+.vscode/
+docker/
+.kas_shell_history
