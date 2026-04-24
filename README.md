@@ -25,20 +25,6 @@ The system is structured around three custom Yocto layers that cleanly separate 
 
 ---
 
-## Project Structure
-
-```
-smart-farm-embedded-linux/
-├── meta-qthmi-bsp/        # Hardware abstraction — BSP, device tree, display drivers
-├── meta-qthmi-distro/     # OS policy — systemd, packages, secure boot, features
-├── meta-qthmi-apps/       # Qt application — HMI, data acquisition, UI logic
-├── kas/
-│   └── raspi4.yml         # KAS build configuration (reproducible builds)
-└── README.md
-```
-
----
-
 ## Yocto Layers
 
 | Layer | Role |
@@ -104,22 +90,6 @@ The system supports multiple communication protocols between the Raspberry Pi 4 
 
 ---
 
-## Quick Start
-
-**Prerequisites:** Linux host machine, Yocto dependencies installed, KAS installed (`pip install kas`)
-
-```bash
-# Clone the repository
-git clone https://github.com/YOUR_USERNAME/smart-farm-embedded-linux.git
-cd smart-farm-embedded-linux
-
-# Build the image (KAS handles layer fetching and config)
-kas build kas/raspi4.yml
-
-# Flash to SD card (replace /dev/sdX with your device)
-dd if=build/tmp/deploy/images/raspberrypi4/core-image-qthmi.wic of=/dev/sdX bs=4M status=progress
-```
-
 > ⚠️ **Never commit the `build/`, `downloads/`, `sstate-cache/`, or `tmp/` directories.** They are large (20–50 GB) and fully reproducible via KAS.
 
 ---
@@ -127,4 +97,4 @@ dd if=build/tmp/deploy/images/raspberrypi4/core-image-qthmi.wic of=/dev/sdX bs=4
 ## Author
 
 **Oussama DGHIM** — Junior Embedded Systems & Microelectronics Engineer  
-[LinkedIn](https://linkedin.com/in/oussama-dghim) · [GitHub](https://github.com/oussama-dghim)
+[LinkedIn](https://www.linkedin.com/in/oussama-dghim-960099331/) · [GitHub](https://github.com/OussamaDGHIM)
