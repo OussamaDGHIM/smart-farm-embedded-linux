@@ -36,6 +36,7 @@ The system is structured around three custom Yocto layers that cleanly separate 
 **External layers used:**
 - `meta-raspberrypi`
 - `meta-openembedded`
+- `meta-waveshare`
 - `openembedded-core`
 - `meta-qt5`
 
